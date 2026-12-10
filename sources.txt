@@ -1,0 +1,7 @@
+https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv
+https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx
+https://raw.githubusercontent.com/canpacheco/fda-data/main/snapshots/2026-10-26/zillow_zori_county.csv
+https://raw.githubusercontent.com/canpacheco/fda-data/main/snapshots/2026-10-26/fema_disaster_declarations.csv
+https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_counties_national.zip
+https://raw.githubusercontent.com/canpacheco/fda-data/main/raw/ers_unemployment_income_2023.xlsx
+https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip

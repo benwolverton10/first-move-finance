@@ -1,0 +1,11 @@
+data_raw/
+notes/
+.venv/
+.env*
+*.pem
+*.key
+secrets.toml
+__pycache__/
+
+*.xlsx
+.streamlit/secrets.toml
