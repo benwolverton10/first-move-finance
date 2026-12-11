@@ -1,0 +1,21 @@
+source,source_keys,matched,unmatched_counties,unused_source_keys,field,values,Benton_AR
+Population,3144,3144,78,0,POPESTIMATE2024,3144,321566.0
+Population,3144,3144,78,0,NPOPCHG2024,3144,9318.0
+Population,3144,3144,78,0,BIRTHS2024,3144,4001.0
+Population,3144,3144,78,0,DEATHS2024,3144,2233.0
+Population,3144,3144,78,0,DOMESTICMIG2024,3144,5720.0
+Population,3144,3144,78,0,INTERNATIONALMIG2024,3144,1814.0
+USDA,3233,3221,1,12,Metro_2023,3221,1.0
+USDA,3233,3221,1,12,Civilian_labor_force_2023,3212,154952.0
+USDA,3233,3221,1,12,Unemployment_rate_2023,3212,2.4
+USDA,3233,3221,1,12,Median_Household_Income_2022,3143,86374.0
+Zillow,1366,1358,1864,8,RegionName,1358,Benton County
+Zillow,1366,1358,1864,8,rent_2026_09,1358,1607.482355615448
+FEMA,3238,3210,12,28,declaration_rows,3210,8.0
+FEMA,3238,3210,12,28,distinct_disasters,3210,8.0
+FEMA,3238,3210,12,28,latest_declaration,3210,2026-01-24T00:00:00.000Z
+Metro,1915,1915,1307,0,CBSA Title,1915,"Fayetteville-Springdale-Rogers, AR"
+Metro,1915,1915,1307,0,Metropolitan/Micropolitan Statistical Area,1915,Metropolitan Statistical Area
+Metro,1915,1915,1307,0,Central/Outlying County,1915,Central
+State population,51,3144,78,0,state_population,3144,3088354.0
+New · Census CBP,3072,3022,200,50,finance_sites,3022,406.0

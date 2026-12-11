@@ -1,0 +1,8 @@
+file,url,bytes,sha256
+co-est2024-alldata.csv,https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv,1769182,abcc8720d669e793bbfdcd440eeec37a78db3b452adbe4ccd1eadf7c72b522b9
+list1_2023.xlsx,https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx,143798,952c4b1e78acbb54e6ec9412434b7602fedacbf021736351a63c181bdb753629
+zillow_zori_county.csv,https://raw.githubusercontent.com/canpacheco/fda-data/main/snapshots/2026-10-26/zillow_zori_county.csv,1958361,442af9aed410fd1edc0aed268c753facdd6e9a1af48ddaae45dde396fd315127
+fema_disaster_declarations.csv,https://raw.githubusercontent.com/canpacheco/fda-data/main/snapshots/2026-10-26/fema_disaster_declarations.csv,2044399,08efef5e945458770f177c3a382216bdbce121737d857aa9b917357d6bf5b27a
+2025_Gaz_counties_national.zip,https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_counties_national.zip,138993,4c90d0f805779923b5958ab13d0c1e9b99fe4932b786bfcf75dd739bb2dcb4ea
+ers_unemployment_income_2023.xlsx,https://raw.githubusercontent.com/canpacheco/fda-data/main/raw/ers_unemployment_income_2023.xlsx,2888683,a997974255a85d8ef5d37d3e1a38719f12feff6225c6c1bf8aed974a62811fe3
+cbp23co.zip,https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip,12919520,e9539e96ceb91608ad44ab1cfc651d7c1ff9b88bddfe7a8ff64134ccde6e9603
